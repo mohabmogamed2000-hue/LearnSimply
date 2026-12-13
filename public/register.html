@@ -1,2 +1,75 @@
-<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>إنشاء حساب | EDGE</title><link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800;900&display=swap" rel="stylesheet"><link rel="stylesheet" href="/css/style.css"></head>
-<body class="auth-body"><a class="auth-back" href="/">← العودة للموقع</a><main class="auth-layout"><div class="auth-aside"><a class="brand" href="/"><span class="brand-mark">E</span><span>EDGE<span class="brand-dot">.</span></span></a><div><span class="eyebrow">JOIN THE NETWORK</span><h1>ابدأ رحلتك<br><span class="gradient-text">مع المعرفة.</span></h1><p>أنشئ حساباً لتكون جزءاً من مجتمع يتعلم عن تقنيات المستقبل.</p></div><div class="auth-decoration">◈</div></div><section class="auth-card"><div class="auth-card-head"><span class="eyebrow">خطوة واحدة فقط</span><h2>إنشاء حساب</h2><p>املأ البيانات التالية لإنشاء حساب جديد.</p></div><form id="registerForm" class="auth-form"><label>الاسم<input name="name" placeholder="اسمك" required minlength="2" autocomplete="name"></label><label>البريد الإلكتروني<input name="email" type="email" placeholder="name@example.com" required autocomplete="email"></label><label>كلمة المرور<input name="password" type="password" placeholder="10 أحرف على الأقل" required minlength="10" autocomplete="new-password"></label><button class="btn btn-primary btn-large" type="submit">إنشاء الحساب <span>←</span></button><p class="form-status" id="authStatus"></p></form><div class="auth-switch">لديك حساب بالفعل؟ <a href="/login.html">سجل الدخول</a></div><small class="security-note">كلمة المرور تُخزن بعد تشفيرها على الخادم.</small></section></main><script src="/js/auth.js"></script></body></html>
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>إنشاء حساب | EDGE</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800;900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./css/style.css" />
+  </head>
+  <body class="auth-body">
+    <a class="auth-back" href="./index.html">← العودة للموقع</a>
+    <main class="auth-layout">
+      <div class="auth-aside">
+        <a class="brand" href="./index.html"
+          ><span class="brand-mark">E</span
+          ><span>EDGE<span class="brand-dot">.</span></span></a
+        >
+        <div>
+          <span class="eyebrow">JOIN THE NETWORK</span>
+          <h1>
+            ابدأ رحلتك<br /><span class="gradient-text">مع المعرفة.</span>
+          </h1>
+          <p>أنشئ حساباً لتكون جزءاً من مجتمع يتعلم عن تقنيات المستقبل.</p>
+        </div>
+        <div class="auth-decoration">◈</div>
+      </div>
+      <section class="auth-card">
+        <div class="auth-card-head">
+          <span class="eyebrow">خطوة واحدة فقط</span>
+          <h2>إنشاء حساب</h2>
+          <p>املأ البيانات التالية لإنشاء حساب جديد.</p>
+        </div>
+        <form id="registerForm" class="auth-form">
+          <label
+            >الاسم<input
+              name="name"
+              placeholder="اسمك"
+              required
+              minlength="2"
+              autocomplete="name" /></label
+          ><label
+            >البريد الإلكتروني<input
+              name="email"
+              type="email"
+              placeholder="name@example.com"
+              required
+              autocomplete="email" /></label
+          ><label
+            >كلمة المرور<input
+              name="password"
+              type="password"
+              placeholder="10 أحرف على الأقل"
+              required
+              minlength="10"
+              autocomplete="new-password" /></label
+          ><button class="btn btn-primary btn-large" type="submit">
+            إنشاء الحساب <span>←</span>
+          </button>
+          <p class="form-status" id="authStatus"></p>
+        </form>
+        <div class="auth-switch">
+          لديك حساب بالفعل؟ <a href="./login.html">سجل الدخول</a>
+        </div>
+        <small class="security-note"
+          >كلمة المرور تُخزن بعد تشفيرها على الخادم.</small
+        >
+      </section>
+    </main>
+
+    <script src="./js/auth.js"></script>
+  </body>
+</html>
