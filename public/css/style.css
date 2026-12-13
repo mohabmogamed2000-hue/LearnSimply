@@ -644,6 +644,9 @@ p {
   color: var(--muted);
   font-size: 10px;
 }
+.footer a {
+  color: var(--cyan);
+}
 .footer p {
   margin: 0;
 }
