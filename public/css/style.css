@@ -1669,3 +1669,14 @@ td {
   color: var(--cyan);
   transform: translateY(-3px);
 }
+
+/* Footer links hover effect */
+.footer a {
+  display: inline-block;
+  transition: color 0.25s ease, transform 0.25s ease;
+}
+
+.footer a:hover {
+  color: var(--cyan);
+  transform: translateY(-3px);
+}
