@@ -108,3 +108,57 @@ if (contactForm) {
     }
   });
 }
+
+
+
+
+// Forced smooth scrolling animation
+document.addEventListener("click", function (e) {
+  const link = e.target.closest('a[href^="#"]');
+
+  if (!link) return;
+
+  const targetId = link.getAttribute("href");
+
+  if (!targetId || targetId === "#") return;
+
+  const target = document.querySelector(targetId);
+
+  if (!target) return;
+
+  e.preventDefault();
+
+  const startPosition = window.scrollY;
+  const targetPosition =
+    target.getBoundingClientRect().top + window.scrollY;
+
+  const distance = targetPosition - startPosition;
+  const duration = 900;
+  let startTime = null;
+
+  function animateScroll(currentTime) {
+    if (!startTime) startTime = currentTime;
+
+    const elapsed = currentTime - startTime;
+    const progress = Math.min(elapsed / duration, 1);
+
+    // Smooth ease-in-out movement
+    const easing = progress < 0.5
+      ? 4 * progress * progress * progress
+      : 1 - Math.pow(-2 * progress + 2, 3) / 2;
+
+    window.scrollTo(0, startPosition + distance * easing);
+
+    if (progress < 1) {
+      requestAnimationFrame(animateScroll);
+    }
+  }
+
+  requestAnimationFrame(animateScroll);
+
+  if (nav && nav.classList.contains("open")) {
+    nav.classList.remove("open");
+  }
+
+  history.replaceState(null, "", targetId);
+}, true);
