@@ -1,12 +1,15 @@
-
 {
-  "name": "edge-computing-school-project",
+  "name": "learnsimply-edge-computing",
   "version": "1.0.0",
-  "description": "Arabic school project website about Edge Computing",
+  "private": true,
+  "description": "LearnSimply educational website",
   "main": "server.js",
   "scripts": {
     "start": "node server.js",
-    "dev": "node --watch server.js"
+    "check": "node --check server.js"
+  },
+  "engines": {
+    "node": ">=18"
   },
   "dependencies": {
     "bcryptjs": "^2.4.3",
