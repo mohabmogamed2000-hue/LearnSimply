@@ -1,78 +1,275 @@
 <!doctype html>
 <html lang="ar" dir="rtl">
-<head>
-  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-  <meta name="description" content="مشروع مدرسي مبسط عن الحوسبة الطرفية Edge Computing">
-  <title>EDGE | الحوسبة الطرفية</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="/css/style.css">
-</head>
-<body>
-  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
-  <header class="topbar">
-    <a class="brand" href="#home"><span class="brand-mark">E</span><span>EDGE<span class="brand-dot">.</span></span></a>
-    <button class="menu-toggle" id="menuToggle" aria-label="فتح القائمة">☰</button>
-    <nav id="mainNav">
-      <a href="#home" class="nav-link active">الرئيسية</a><a href="#about" class="nav-link">عن التقنية</a>
-      <a href="#benefits" class="nav-link">المميزات</a><a href="#uses" class="nav-link">الاستخدامات</a>
-      <a href="/research.html" class="nav-link">البحث العلمي</a>
-    </nav>
-    <div class="nav-actions" id="navActions"><a class="btn btn-ghost" href="/login.html">تسجيل الدخول</a><a class="btn btn-primary" href="/register.html">إنشاء حساب</a></div>
-  </header>
-
-  <main>
-    <section class="hero section-wrap" id="home">
-      <div class="hero-copy">
-        <div class="eyebrow"><span class="pulse"></span> مستقبل أسرع وأكثر ذكاءً</div>
-        <h1>قوة الحوسبة<br><span class="gradient-text">أقرب إليك.</span></h1>
-        <p class="hero-lead">اكتشف كيف تجعل الحوسبة الطرفية الأجهزة والخدمات الرقمية أسرع، من خلال معالجة البيانات بالقرب من المكان الذي يتم إنشاؤها فيه.</p>
-        <div class="hero-actions"><a class="btn btn-primary btn-large" href="/research.html">ابدأ استكشاف البحث <span>←</span></a><a class="text-link" href="#about">اكتشف التقنية <span>↓</span></a></div>
-        <div class="hero-stats"><div><strong>زمن أقل</strong><small>في نقل البيانات</small></div><div><strong>استجابة أسرع</strong><small>للتطبيقات الذكية</small></div><div><strong>اتصال أذكى</strong><small>بين الأجهزة</small></div></div>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta
+      name="description"
+      content="مشروع مدرسي مبسط عن الحوسبة الطرفية Edge Computing"
+    />
+    <title>EDGE | الحوسبة الطرفية</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800;900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./css/style.css" />
+  </head>
+  <body>
+    <div class="ambient ambient-one"></div>
+    <div class="ambient ambient-two"></div>
+    <header class="topbar">
+      <a class="brand" href="#home"
+        ><span class="brand-mark">E</span
+        ><span>EDGE<span class="brand-dot">.</span></span></a
+      >
+      <button class="menu-toggle" id="menuToggle" aria-label="فتح القائمة">
+        ☰
+      </button>
+      <nav id="mainNav">
+        <a href="#home" class="nav-link active">الرئيسية</a
+        ><a href="#about" class="nav-link">عن التقنية</a>
+        <a href="#benefits" class="nav-link">المميزات</a
+        ><a href="#uses" class="nav-link">الاستخدامات</a>
+        <a href="./research.html" class="nav-link">البحث العلمي</a
+        ><a href="./about.html" class="nav-link">من نحن</a>
+      </nav>
+      <div class="nav-actions" id="navActions">
+        <a class="btn btn-ghost" href="./login.html">تسجيل الدخول</a
+        ><a class="btn btn-primary" href="./register.html">إنشاء حساب</a>
       </div>
-      <div class="hero-visual">
-        <div class="orbit orbit-a"></div><div class="orbit orbit-b"></div>
-        <div class="core-card"><div class="core-icon">⌁</div><span class="tiny-label">EDGE NODE</span><strong>معالجة<br>قريبة منك</strong><div class="core-line"></div><small>DATA · COMPUTE · CONNECT</small></div>
-        <div class="float-card float-top"><span class="float-icon">◈</span><span><b>Low Latency</b><small>استجابة سريعة</small></span><i>●</i></div>
-        <div class="float-card float-bottom"><span class="float-icon">⌘</span><span><b>Smart Devices</b><small>أجهزة متصلة</small></span><i>●</i></div>
-        <div class="node node-1"></div><div class="node node-2"></div><div class="node node-3"></div>
-      </div>
-    </section>
+    </header>
 
-    <section class="ticker"><div>EDGE COMPUTING <span>✳</span> INTERNET OF THINGS <span>✳</span> SMART CITIES <span>✳</span> REAL-TIME DATA <span>✳</span> EDGE COMPUTING</div></section>
+    <main>
+      <section class="hero section-wrap" id="home">
+        <div class="hero-copy">
+          <div class="eyebrow">
+            <span class="pulse"></span> مستقبل أسرع وأكثر ذكاءً
+          </div>
+          <h1>
+            قوة الحوسبة<br /><span class="gradient-text">أقرب إليك.</span>
+          </h1>
+          <p class="hero-lead">
+            اكتشف كيف تجعل الحوسبة الطرفية الأجهزة والخدمات الرقمية أسرع، من
+            خلال معالجة البيانات بالقرب من المكان الذي يتم إنشاؤها فيه.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary btn-large" href="./research.html"
+              >ابدأ استكشاف البحث <span>←</span></a
+            ><a class="text-link" href="#about">اكتشف التقنية <span>↓</span></a>
+          </div>
+          <div class="hero-stats">
+            <div><strong>زمن أقل</strong><small>في نقل البيانات</small></div>
+            <div>
+              <strong>استجابة أسرع</strong><small>للتطبيقات الذكية</small>
+            </div>
+            <div><strong>اتصال أذكى</strong><small>بين الأجهزة</small></div>
+          </div>
+        </div>
+        <div class="hero-visual">
+          <div class="orbit orbit-a"></div>
+          <div class="orbit orbit-b"></div>
+          <div class="core-card">
+            <div class="core-icon">⌁</div>
+            <span class="tiny-label">EDGE NODE</span
+            ><strong>معالجة<br />قريبة منك</strong>
+            <div class="core-line"></div>
+            <small>DATA · COMPUTE · CONNECT</small>
+          </div>
+          <div class="float-card float-top">
+            <span class="float-icon">◈</span
+            ><span><b>Low Latency</b><small>استجابة سريعة</small></span
+            ><i>●</i>
+          </div>
+          <div class="float-card float-bottom">
+            <span class="float-icon">⌘</span
+            ><span><b>Smart Devices</b><small>أجهزة متصلة</small></span
+            ><i>●</i>
+          </div>
+          <div class="node node-1"></div>
+          <div class="node node-2"></div>
+          <div class="node node-3"></div>
+        </div>
+      </section>
 
-    <section class="section-wrap content-section" id="about">
-      <div class="section-heading"><span class="eyebrow">01 / المفهوم</span><h2>ما هي <span class="gradient-text">الحوسبة الطرفية؟</span></h2><p>طريقة حديثة لمعالجة البيانات بالقرب من مصدرها بدلاً من إرسال كل شيء إلى مركز بيانات بعيد.</p></div>
-      <div class="definition-grid">
-        <div class="glass-panel definition-main"><span class="panel-number">01</span><div class="big-symbol">⌁</div><h3>الحوسبة بالقرب من المصدر</h3><p>تخيل كاميرا ذكية تكتشف الحركة بنفسها، أو جهازاً طبياً يحلل القياسات فوراً. هذا هو جوهر الحوسبة الطرفية: تنفيذ جزء من المعالجة بالقرب من الجهاز الذي جمع البيانات.</p><a class="inline-link" href="/research.html">اقرأ الشرح الكامل ←</a></div>
-        <div class="mini-stack"><div class="glass-panel mini-panel"><span class="mini-icon">◉</span><h3>زمن استجابة أقل</h3><p>لا تحتاج البيانات دائماً إلى رحلة طويلة إلى خادم بعيد.</p></div><div class="glass-panel mini-panel"><span class="mini-icon">▦</span><h3>استخدام أفضل للشبكة</h3><p>يمكن إرسال النتائج المهمة فقط بدلاً من إرسال كل البيانات.</p></div></div>
-      </div>
-    </section>
+      <section class="ticker">
+        <div>
+          EDGE COMPUTING <span>✳</span> INTERNET OF THINGS <span>✳</span> SMART
+          CITIES <span>✳</span> REAL-TIME DATA <span>✳</span> EDGE COMPUTING
+        </div>
+      </section>
 
-    <section class="section-wrap content-section" id="benefits">
-      <div class="section-heading"><span class="eyebrow">02 / لماذا تهمنا؟</span><h2>مميزات تصنع <span class="gradient-text">فرقاً حقيقياً</span></h2><p>تساعد الحوسبة الطرفية في بناء خدمات رقمية أكثر سرعة ومرونة.</p></div>
-      <div class="feature-grid">
-        <article class="feature-card"><span class="feature-icon">↯</span><h3>سرعة الاستجابة</h3><p>تقليل المسافة التي تقطعها البيانات قد يقلل التأخير، وهو أمر مهم في التطبيقات الفورية.</p><span class="feature-index">01</span></article>
-        <article class="feature-card"><span class="feature-icon">◌</span><h3>تقليل نقل البيانات</h3><p>يمكن معالجة البيانات محلياً وإرسال الملخصات أو النتائج الضرورية فقط.</p><span class="feature-index">02</span></article>
-        <article class="feature-card"><span class="feature-icon">⬡</span><h3>استمرار العمل</h3><p>قد تستمر بعض الوظائف المحلية حتى عند ضعف الاتصال بالإنترنت.</p><span class="feature-index">03</span></article>
-        <article class="feature-card"><span class="feature-icon">⛨</span><h3>تحكم أكبر بالبيانات</h3><p>يمكن إبقاء بعض البيانات بالقرب من مصدرها، مع ضرورة تطبيق حماية مناسبة.</p><span class="feature-index">04</span></article>
-      </div>
-    </section>
+      <section class="section-wrap content-section" id="about">
+        <div class="section-heading">
+          <span class="eyebrow">01 / المفهوم</span>
+          <h2>ما هي <span class="gradient-text">الحوسبة الطرفية؟</span></h2>
+          <p>
+            طريقة حديثة لمعالجة البيانات بالقرب من مصدرها بدلاً من إرسال كل شيء
+            إلى مركز بيانات بعيد.
+          </p>
+        </div>
+        <div class="definition-grid">
+          <div class="glass-panel definition-main">
+            <span class="panel-number">01</span>
+            <div class="big-symbol">⌁</div>
+            <h3>الحوسبة بالقرب من المصدر</h3>
+            <p>
+              تخيل كاميرا ذكية تكتشف الحركة بنفسها، أو جهازاً طبياً يحلل
+              القياسات فوراً. هذا هو جوهر الحوسبة الطرفية: تنفيذ جزء من المعالجة
+              بالقرب من الجهاز الذي جمع البيانات.
+            </p>
+            <a class="inline-link" href="./research.html"
+              >اقرأ الشرح الكامل ←</a
+            >
+          </div>
+          <div class="mini-stack">
+            <div class="glass-panel mini-panel">
+              <span class="mini-icon">◉</span>
+              <h3>زمن استجابة أقل</h3>
+              <p>لا تحتاج البيانات دائماً إلى رحلة طويلة إلى خادم بعيد.</p>
+            </div>
+            <div class="glass-panel mini-panel">
+              <span class="mini-icon">▦</span>
+              <h3>استخدام أفضل للشبكة</h3>
+              <p>يمكن إرسال النتائج المهمة فقط بدلاً من إرسال كل البيانات.</p>
+            </div>
+          </div>
+        </div>
+      </section>
 
-    <section class="use-section" id="uses"><div class="section-wrap content-section">
-      <div class="section-heading"><span class="eyebrow">03 / في الحياة اليومية</span><h2>أين نرى الحوسبة <span class="gradient-text">الطرفية؟</span></h2><p>تظهر فكرتها في مجالات كثيرة حولنا.</p></div>
-      <div class="use-grid">
-        <div class="use-card"><div class="use-art art-city">⌂</div><div><span>01 — المدن الذكية</span><h3>إدارة المرور</h3><p>تحليل بيانات الكاميرات والحساسات قرب التقاطعات للمساعدة في تنظيم حركة المرور.</p></div></div>
-        <div class="use-card"><div class="use-art art-health">✚</div><div><span>02 — الرعاية الصحية</span><h3>الأجهزة الطبية</h3><p>تحليل بعض القياسات بالقرب من أجهزة المتابعة لإظهار تنبيهات بسرعة.</p></div></div>
-        <div class="use-card"><div class="use-art art-factory">▤</div><div><span>03 — الصناعة</span><h3>المصانع الذكية</h3><p>متابعة الآلات واكتشاف مؤشرات الأعطال في وقت مبكر.</p></div></div>
-      </div>
-    </div></section>
+      <section class="section-wrap content-section" id="benefits">
+        <div class="section-heading">
+          <span class="eyebrow">02 / لماذا تهمنا؟</span>
+          <h2>مميزات تصنع <span class="gradient-text">فرقاً حقيقياً</span></h2>
+          <p>تساعد الحوسبة الطرفية في بناء خدمات رقمية أكثر سرعة ومرونة.</p>
+        </div>
+        <div class="feature-grid">
+          <article class="feature-card">
+            <span class="feature-icon">↯</span>
+            <h3>سرعة الاستجابة</h3>
+            <p>
+              تقليل المسافة التي تقطعها البيانات قد يقلل التأخير، وهو أمر مهم في
+              التطبيقات الفورية.
+            </p>
+            <span class="feature-index">01</span>
+          </article>
+          <article class="feature-card">
+            <span class="feature-icon">◌</span>
+            <h3>تقليل نقل البيانات</h3>
+            <p>
+              يمكن معالجة البيانات محلياً وإرسال الملخصات أو النتائج الضرورية
+              فقط.
+            </p>
+            <span class="feature-index">02</span>
+          </article>
+          <article class="feature-card">
+            <span class="feature-icon">⬡</span>
+            <h3>استمرار العمل</h3>
+            <p>قد تستمر بعض الوظائف المحلية حتى عند ضعف الاتصال بالإنترنت.</p>
+            <span class="feature-index">03</span>
+          </article>
+          <article class="feature-card">
+            <span class="feature-icon">⛨</span>
+            <h3>تحكم أكبر بالبيانات</h3>
+            <p>
+              يمكن إبقاء بعض البيانات بالقرب من مصدرها، مع ضرورة تطبيق حماية
+              مناسبة.
+            </p>
+            <span class="feature-index">04</span>
+          </article>
+        </div>
+      </section>
 
-    <section class="section-wrap cta-section"><div class="cta-card"><div><span class="eyebrow">اكتشف أكثر</span><h2>المعرفة تبدأ من <span class="gradient-text">سؤال.</span></h2><p>اقرأ البحث الكامل لتتعرف على طريقة العمل والتحديات والمستقبل.</p></div><a class="btn btn-primary btn-large" href="/research.html">انتقل إلى البحث <span>←</span></a><div class="cta-glow"></div></div></section>
+      <section class="use-section" id="uses">
+        <div class="section-wrap content-section">
+          <div class="section-heading">
+            <span class="eyebrow">03 / في الحياة اليومية</span>
+            <h2>أين نرى الحوسبة <span class="gradient-text">الطرفية؟</span></h2>
+            <p>تظهر فكرتها في مجالات كثيرة حولنا.</p>
+          </div>
+          <div class="use-grid">
+            <div class="use-card">
+              <div class="use-art art-city">⌂</div>
+              <div>
+                <span>01 — المدن الذكية</span>
+                <h3>إدارة المرور</h3>
+                <p>
+                  تحليل بيانات الكاميرات والحساسات قرب التقاطعات للمساعدة في
+                  تنظيم حركة المرور.
+                </p>
+              </div>
+            </div>
+            <div class="use-card">
+              <div class="use-art art-health">✚</div>
+              <div>
+                <span>02 — الرعاية الصحية</span>
+                <h3>الأجهزة الطبية</h3>
+                <p>
+                  تحليل بعض القياسات بالقرب من أجهزة المتابعة لإظهار تنبيهات
+                  بسرعة.
+                </p>
+              </div>
+            </div>
+            <div class="use-card">
+              <div class="use-art art-factory">▤</div>
+              <div>
+                <span>03 — الصناعة</span>
+                <h3>المصانع الذكية</h3>
+                <p>متابعة الآلات واكتشاف مؤشرات الأعطال في وقت مبكر.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
 
-    <section class="section-wrap contact-section"><div><span class="eyebrow">تواصل معنا</span><h2>هل لديك سؤال؟</h2><p>أرسل ملاحظتك حول المشروع.</p></div><form id="contactForm" class="contact-form"><input name="name" placeholder="الاسم" required><input name="email" type="email" placeholder="البريد الإلكتروني" required><textarea name="message" placeholder="اكتب رسالتك..." required></textarea><button class="btn btn-primary" type="submit">إرسال الرسالة ←</button><p class="form-status" id="contactStatus"></p></form></section>
-  </main>
-  <footer class="footer"><a class="brand" href="#home"><span class="brand-mark">E</span><span>EDGE<span class="brand-dot">.</span></span></a><p>مشروع تعليمي مبسط عن الحوسبة الطرفية</p><span>© 2026 EDGE PROJECT</span></footer>
-  <script src="/js/main.js"></script>
-</body></html>
+      <section class="section-wrap cta-section">
+        <div class="cta-card">
+          <div>
+            <span class="eyebrow">اكتشف أكثر</span>
+            <h2>المعرفة تبدأ من <span class="gradient-text">سؤال.</span></h2>
+            <p>اقرأ البحث الكامل لتتعرف على طريقة العمل والتحديات والمستقبل.</p>
+          </div>
+          <a class="btn btn-primary btn-large" href="./research.html"
+            >انتقل إلى البحث <span>←</span></a
+          >
+          <div class="cta-glow"></div>
+        </div>
+      </section>
+
+      <section class="section-wrap contact-section" id="contact">
+        <div>
+          <span class="eyebrow">تواصل معنا</span>
+          <h2>هل لديك سؤال؟</h2>
+          <p>أرسل ملاحظتك حول المشروع.</p>
+        </div>
+        <form id="contactForm" class="contact-form">
+          <input name="name" placeholder="الاسم" required /><input
+            name="email"
+            type="email"
+            placeholder="البريد الإلكتروني"
+            required
+          /><textarea
+            name="message"
+            placeholder="اكتب رسالتك..."
+            required
+          ></textarea
+          ><button class="btn btn-primary" type="submit">
+            إرسال الرسالة ←
+          </button>
+          <p class="form-status" id="contactStatus"></p>
+        </form>
+      </section>
+    </main>
+    <footer class="footer">
+      <a class="brand" href="#home"
+        ><span class="brand-mark">E</span
+        ><span>EDGE<span class="brand-dot">.</span></span></a
+      >
+      <p>مشروع تعليمي مبسط عن الحوسبة الطرفية</p>
+      <a class="footer-about-link" href="./about.html">تعرف علينا</a
+      ><span>© 2026 EDGE PROJECT</span>
+    </footer>
+    <script src="./js/main.js"></script>
+  </body>
+</html>
