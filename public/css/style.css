@@ -1659,3 +1659,13 @@ td {
     grid-template-columns: 1fr;
   }
 }
+
+.topbar nav .nav-link {
+  display: inline-block;
+  transition: color 0.25s ease, transform 0.25s ease;
+}
+
+.topbar nav .nav-link:hover {
+  color: var(--cyan);
+  transform: translateY(-3px);
+}
